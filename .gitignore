@@ -1,0 +1,22 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS folder attributes
+._*
+
+# macOS Spotlight files
+.Spotlight-V100
+.Trashes
+
+# macOS volume files
+.VolumeIcon.icns
+
+# Windows recycle bin
+$RECYCLE.BIN/
