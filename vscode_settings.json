@@ -1,0 +1,20 @@
+{
+    "chat.disableAIFeatures": true,
+    "editor.rulers": [80],
+    // "editor.rulers": [100],
+    // "editor.rulers": [120],
+    "editor.renderWhitespace": "trailing",
+    "explorer.compactFolders": false,
+    "workbench.activityBar.location": "hidden",
+    "workbench.layoutControl.enabled": false,
+    "workbench.startupEditor": "none",
+    "workbench.tips.enabled": false,
+    "workbench.navigationControl.enabled": false,
+    "window.commandCenter": false,
+    "workbench.editor.tabSizing": "shrink",
+    "editor.minimap.autohide": "mouseover",
+
+    // vim settings
+    "editor.lineNumbers": "relative",
+    "vim.disableExtension": false
+}
